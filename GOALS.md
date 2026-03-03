@@ -1,0 +1,47 @@
+# GOALS.md
+
+## Identity
+
+**Role:** [Your Role] at [COMPANY]
+**Product area:** [Your product area]
+**Reporting to:** [Manager name and title]
+
+## Ownership Areas
+
+- [Area 1 — e.g., "Core banking product"]
+- [Area 2 — e.g., "Payments infrastructure"]
+- [Area 3 — e.g., "Customer onboarding"]
+
+## Current Goals (Q_ 20__)
+
+### Goal 1: [Top Priority]
+**Target:** [Specific, measurable outcome]
+**Why:** [Strategic context — why this matters now]
+**Key results:**
+- [ ] [KR 1]
+- [ ] [KR 2]
+- [ ] [KR 3]
+
+### Goal 2: [Second Priority]
+**Target:** [Specific, measurable outcome]
+**Why:** [Strategic context]
+**Key results:**
+- [ ] [KR 1]
+- [ ] [KR 2]
+
+### Goal 3: [Third Priority]
+**Target:** [Specific, measurable outcome]
+**Why:** [Strategic context]
+**Key results:**
+- [ ] [KR 1]
+- [ ] [KR 2]
+
+## Constraints
+
+- [Constraint 1 — e.g., "Skeleton engineering crew (3 devs)"]
+- [Constraint 2 — e.g., "Regulatory approvals required for new payment rails"]
+- [Constraint 3 — e.g., "No dedicated QA — PM owns testing"]
+
+## Strategic Context
+
+> [2-3 sentences on the broader company strategy and how your product area fits in. What's the thesis? What does winning look like?]
