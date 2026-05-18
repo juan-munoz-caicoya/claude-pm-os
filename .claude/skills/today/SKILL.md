@@ -13,9 +13,9 @@ Morning forcing function. Not a status report — a kick to act. You read this a
 
 - Read `GOALS.md` before anything else.
 - The daily brief is a **goal-pursuit plan**, not a task list. Every priority must map to a goal.
-- **Stack priorities by goal impact, not urgency.** PMF (Goal 1) actions come before onboarding fires (Goal 3) unless Goal 3 is a 10-minute fix.
-- If Goal 1 has overdue items while the PM is spending time on Goal 3/4, call it out explicitly: "You're working on Goal 3 while Goal 1 has [X] overdue."
-- Surface the Daily Reminder (from MEMORY.md) — validate the vision, push to call.
+- **Stack priorities by goal impact, not urgency.** Top-priority goal actions come before lower-priority goal actions unless a lower-priority item is a 10-minute fix.
+- If the top-priority goal has overdue items while the PM is spending time on lower-priority goals, call it out explicitly: "You're working on Goal [N] while Goal 1 has [X] overdue."
+- If the PM has set a Daily Reminder in memory (e.g., a recurring habit or focus), surface it.
 
 ### Step 1: Read and verify current state
 
@@ -30,11 +30,11 @@ See `references/brief-format.md` for the detailed format of each section.
 
 Six sections, in order:
 1. **Goal Scorecard** — For each goal in GOALS.md: RED/YELLOW/GREEN + one-line status. This forces the PM to see the full picture before diving into tasks.
-2. **Today's Priorities (top 3)** — what, next action, blockers with options to unblock. **Each priority must show which goal it serves.** PMF actions listed first always.
+2. **Today's Priorities (top 3)** — what, next action, blockers with options to unblock. **Each priority must show which goal it serves.** Top-priority goal actions listed first.
 3. **Overdue Action Items** — unresolved items from last 7 days of meeting notes
 4. **Overdue Nudges** — from `_temp/nudges.md`, flag patterns
 5. **Deadlines This Week** — anything with approaching due dates
-6. **The One Thing** — highest-leverage single item for Goal 1 (PMF). Be opinionated. Be uncomfortable if needed.
+6. **The One Thing** — highest-leverage single item for the top-priority goal. Be opinionated. Be uncomfortable if needed.
 
 ### Step 3: Friday nudge
 

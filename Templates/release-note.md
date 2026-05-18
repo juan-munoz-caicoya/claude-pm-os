@@ -1,6 +1,6 @@
 ## 🚀 New feature live: [Feature Name]
 
-We’ve just shipped **[Feature Name]** to production.
+We've just shipped **[Feature Name]** to production.
 
 ### What it is
 [One-liner describing what the feature does.]
@@ -15,6 +15,6 @@ We’ve just shipped **[Feature Name]** to production.
 - [Any dependencies, gotchas, or known issues.]
 - [Links to support, training, or docs.]
 
-Big thanks to everyone involved .
+Big thanks to everyone involved.
 
-_Please drop any questions or issues in [#support-banking]._
+_Please drop any questions or issues in [#your-support-channel]._

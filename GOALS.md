@@ -8,9 +8,9 @@
 
 ## Ownership Areas
 
-- [Area 1 — e.g., "Core banking product"]
-- [Area 2 — e.g., "Payments infrastructure"]
-- [Area 3 — e.g., "Customer onboarding"]
+- [Area 1 — e.g., "Core product surface area you own"]
+- [Area 2 — e.g., "Adjacent area you contribute to"]
+- [Area 3 — e.g., "Cross-cutting concern like onboarding or activation"]
 
 ## Current Goals (Q_ 20__)
 
@@ -38,8 +38,8 @@
 
 ## Constraints
 
-- [Constraint 1 — e.g., "Skeleton engineering crew (3 devs)"]
-- [Constraint 2 — e.g., "Regulatory approvals required for new payment rails"]
+- [Constraint 1 — e.g., "Small engineering team (N engineers)"]
+- [Constraint 2 — e.g., "Regulatory or compliance approvals required for new launches"]
 - [Constraint 3 — e.g., "No dedicated QA — PM owns testing"]
 
 ## Strategic Context

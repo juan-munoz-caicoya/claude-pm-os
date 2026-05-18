@@ -38,7 +38,7 @@
 - Show diff: what moved to archive, what's new, what slipped
 
 ### Knowledge/ updates
-- If meetings or project work revealed new domain knowledge → propose edits to `Knowledge/Reference/payments-domain.md`, `banking-domain.md`, or `glossary.md`
+- If meetings or project work revealed new domain knowledge → propose edits to `Knowledge/Reference/domain-knowledge.md` or `glossary.md` (or whichever Reference files apply)
 - If competitor information surfaced → propose update to `Knowledge/Research/competitors.md`
 - If stakeholder preferences or positions were learned → propose updates to relevant `Knowledge/People/` files
 - For each proposed update, show: which file, what to add/change, why

@@ -20,13 +20,16 @@ Draft a Slack message tailored to the recipient's communication style, using the
    - **Direct variant:** For routine updates, requests, FYIs — no greeting, no sign-off, chat-ready
    - **Warmer variant:** For sensitive topics or relationship-building — softer opening, still concise
 
-4. **Adapt to recipient:**
-   - [CEO]: frame around momentum, strategic impact, be bold
-   - [CFO]: lead with numbers, share docs upfront, no surprises
-   - [Head of Eng]: frame the problem, let them propose solutions
-   - [VP Product]: strategic framing, long-term thinking
-   - [Ops Director]: specific details, operational clarity
-   - [Compliance/Legal]: compliance angle, loop in early, be precise
+4. **Adapt to recipient by role:**
+   The recipient's `People/` file should override this, but as defaults if no file exists:
+   - **CEO / founder:** frame around momentum and strategic impact, be bold
+   - **CFO / finance lead:** lead with numbers, share docs upfront, no surprises
+   - **Engineering lead:** frame the problem, let them propose solutions
+   - **Product peer / leader:** strategic framing, long-term thinking
+   - **Ops / GTM lead:** specific details, operational clarity
+   - **Compliance / legal:** compliance angle, loop in early, be precise
+   - **Designer:** give user-context and intent, not just the task
+   - **Customer:** see `/outreach-draft` instead
 
 5. **Quality check:**
    - Under 100 words (if longer, it should be a document)

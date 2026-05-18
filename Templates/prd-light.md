@@ -36,7 +36,7 @@
 
 ## Who
 
-> _[One precise sentence. Be specific: "US merchants doing >$50K/mo on Shopify who route payouts to [COMPANY]" not "our customers."]_
+> _[One precise sentence. Be specific: name segment, geo, size, and behavior — not "our customers."]_
 
 <details>
 <summary><strong>Extended version</strong></summary>

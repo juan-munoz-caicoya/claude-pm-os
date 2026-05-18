@@ -11,7 +11,7 @@ Check every file in `Knowledge/Reference/` for the `Last updated:` timestamp on 
 
 Also spot-check:
 - `Knowledge/Research/competitors.md` — has the competitive landscape changed?
-- `Knowledge/Research/customer-evidence.md` — is the PMF scoreboard current?
+- `Knowledge/Research/customer-evidence.md` (or equivalent customer-insight file) — is it current?
 - `Knowledge/People/` — are profiles for active collaborators up to date?
 
 ## 2. _temp/ Hygiene
@@ -49,13 +49,9 @@ Determine what was actually used this week by checking for evidence:
 - `/weekly-review` → check if it was run this week
 - `/close-week` → this is it
 
-**Agents — check for evidence of use:**
-- `copilot` → always active (default)
-- `strategy` → check if strategic analysis docs were created
-- `research` → check for new Research/ files or Knowledge/ updates from web sources
-- `customer-insights` → check for new `customer-conversations/` files or `customer-evidence.md` updates
-- `nium-solution-engineer` → check for international payments work
-- `ux-flow-designer` → check for UX/design output files
+**Agents (optional — if you've added any to `.claude/agents/`):**
+- For each agent defined, check for evidence of use this week (output files, mentions in session, knowledge updates attributable to it)
+- The base template ships no agents — this is a customization point
 
 **For unused skills/agents, assess:**
 - Was there an opportunity to use it but it was skipped? (e.g., meeting happened but `/meeting-notes` wasn't run)

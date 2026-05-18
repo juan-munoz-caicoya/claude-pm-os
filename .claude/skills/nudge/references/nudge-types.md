@@ -10,13 +10,14 @@
 | **Accountability** | Something slipped past a deadline | "We agreed on [X] by [date]. That was [N] days ago. What's the status?" |
 | **Praise + push** | Someone delivered, keep momentum | "Great work on [X]. Next thing I need: [Y] by [date]." |
 
-## Person-Specific Rules
+## Role-Specific Defaults
 
-- **[Eng Manager]**: Frame around priorities and trade-offs, not just deadlines. If they're new, help them succeed by making the priority stack clear.
-- **[Designer A]**: Give context on why this matters to the user. Connect their work to customer evidence.
-- **[Designer B]**: Same as Designer A — lead with user context and intent.
-- **[Head of Eng]**: Escalation only. Don't nudge on small things. Use for blockers, pattern issues, or when something needs their authority to unblock.
-- For anyone else, read their `Knowledge/People/` file and adapt.
+Use these as defaults when no `Knowledge/People/[name].md` file exists. Always prefer the People file when one is present.
+
+- **Engineering manager / TL:** Frame around priorities and trade-offs, not just deadlines. If they're new, help them succeed by making the priority stack clear.
+- **Designer:** Give context on why this matters to the user. Connect their work to customer evidence, not just the spec.
+- **Head of Engineering / senior eng leader:** Escalation only. Don't nudge on small things. Use for blockers, pattern issues, or when something needs their authority to unblock.
+- **Anyone else:** Read their `Knowledge/People/` file and adapt. If no file exists, default to the PM's direct style from `GOALS.md` / `global-claude.md`.
 
 ## Drafting Rules
 

@@ -30,7 +30,7 @@
    - Read today's DM conversations with all listed people
    - Search for group chats involving listed people
 3. **Surface and summarize:**
-   - **Decisions made:** Any decisions in channels or DMs that affect banking work
+   - **Decisions made:** Any decisions in channels or DMs that affect the PM's product area
    - **Action items for the PM:** Things assigned to or requested of the PM
    - **Unresolved threads:** Conversations where the PM was tagged or asked a question but hasn't responded
    - **Context for Knowledge/:** New information about customers, vendors, competitors, or domain knowledge
@@ -86,8 +86,8 @@ Walk through each of today's priorities:
 Based on today's meetings, conversations, and work:
 
 1. Propose updates to any `Knowledge/` files where something new was learned:
-   - `Knowledge/Research/customer-evidence.md` — new customer quotes, objections, signals
-   - `Knowledge/Reference/payments-domain.md` — new domain knowledge
+   - `Knowledge/Research/customer-evidence.md` (or equivalent) — new customer quotes, objections, signals
+   - `Knowledge/Reference/domain-knowledge.md` — new domain knowledge
    - `Knowledge/Research/competitors.md` — competitive intel
    - `Knowledge/People/` — communication preferences, positions, priorities learned today
 2. **Show diffs for each proposed update. Don't auto-edit.**
@@ -98,8 +98,8 @@ Based on today's meetings, conversations, and work:
 1. If Google Calendar MCP is connected: pull tomorrow's calendar and flag anything needing prep
    - Format: **"[Time] — [Meeting] — Prep: [specific action]"**
    - Examples:
-     - "10am — 1:1 with [CEO] — Read their People/ file. Have the PMF scoreboard ready."
-     - "2pm — Pricing review with [CFO] — Make sure the wire fee proposal is finalized."
+     - "10am — 1:1 with [manager] — Read their People/ file. Have the current scoreboard ready."
+     - "2pm — Pricing review with [finance lead] — Make sure the pricing memo is finalized."
 2. If no calendar MCP: check `Tasks/active.md` daily focus table for tomorrow's planned focus and flag prep needed
 3. If nothing needs prep, say "No prep needed for tomorrow."
 

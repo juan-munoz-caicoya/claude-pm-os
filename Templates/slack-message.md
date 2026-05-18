@@ -38,4 +38,4 @@ When running `/slack-message`:
    - **One message, one purpose** — don't combine multiple asks
    - **Adapt tone to recipient** — the People/ file tells you how they prefer to receive information
    - **Under 100 words** — if it's longer, it should be a document, not a Slack message
-5. If the recipient doesn't have a People/ file, draft with Juan's default direct style
+5. If the recipient doesn't have a People/ file, draft with the user's default direct style (see `global-claude.md` / `~/.claude/CLAUDE.md` and `GOALS.md`)

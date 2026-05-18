@@ -34,7 +34,7 @@
 
 ## Who
 
-> [One precise sentence. Be specific: "US merchants doing >$50K/mo on Shopify who route payouts to [COMPANY]" not "our customers."]
+> [One precise sentence. Be specific: name segment, geo, size, and behavior — not "our customers."]
 
 <details>
 <summary><strong>Extended version</strong></summary>
@@ -133,8 +133,8 @@ When running `/prd-draft`:
 3. Draft iteratively — TL;DR sections first, Extended versions after alignment
 4. Run through all 4 reviewer lenses before finalizing:
    - `reviewers/engineering.md` — Is this buildable? What's missing technically?
-   - `reviewers/commercial.md` — Will merchants use this? Is the value prop clear?
+   - `reviewers/commercial.md` — Will customers use this? Is the value prop clear?
    - `reviewers/finance.md` — What are the unit economics?
-   - `reviewers/executive.md` — Does the [CEO] care about this right now?
-5. Flag compliance dependencies explicitly — banking is regulated
+   - `reviewers/executive.md` — Does this serve the current strategic priority?
+5. Flag compliance / regulatory / privacy dependencies explicitly if relevant to your domain
 6. After finalizing, prompt to log key decisions in the project's `decision-log.md`

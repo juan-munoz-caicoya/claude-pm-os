@@ -1,4 +1,4 @@
-# Pricing Memo: [Rail / Feature Name]
+# Pricing Memo: [Feature / Product / Tier Name]
 
 **Date:** YYYY-MM-DD | **DRI:** [PM Name] | **Status:** Draft / In Review / Approved
 
@@ -10,22 +10,25 @@
 
 ## Current Pricing
 
-| Rail / Feature | Current Price | Cost to [COMPANY] | Margin | Notes |
+| Item | Current Price | Cost to Serve | Margin | Notes |
 | --- | --- | --- | --- | --- |
 | | | | | |
 
 ## Competitor Comparison
 
-| Provider | [Rail/Feature] Price | Other Fees | Notes |
-| --- | --- | --- | --- |
-| Mercury | | | |
-| Brex | | | |
-| Relay | | | |
-| Ramp | | | |
+<!-- Replace these example competitor rows with your actual direct competitors. -->
 
-## Unit Economics by Rail
+| Competitor | Price | Other Fees / Notes |
+| --- | --- | --- |
+| [Competitor A] | | |
+| [Competitor B] | | |
+| [Competitor C] | | |
 
-| Rail | Volume (monthly) | Revenue per txn | Cost per txn | Net margin | Annual impact |
+## Unit Economics
+
+<!-- "Unit" can be transaction, user, seat, request, order — whatever your business measures. -->
+
+| Item | Monthly Volume | Revenue per Unit | Cost per Unit | Net Margin | Annual Impact |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
@@ -43,9 +46,9 @@
 
 > [Clear recommendation — which scenario and why. Lead with the decision, not the analysis.]
 
-**Impact on funding conversion:** [How does this pricing affect the loss leader → funding equation?]
+**Strategic impact:** [If this is a loss leader or strategic price point, show the funnel from pricing decision to the outcome you care about — retention, conversion, expansion, market share.]
 
-**[bank partner] implications:** [Does this require bank partner approval? Timeline?]
+**Partner / approval implications:** [Does this require sign-off from a partner, regulator, or internal stakeholder? Timeline?]
 
 ## Risks
 
@@ -64,10 +67,10 @@
 ## Instructions for Claude
 
 When running `/pricing-analysis`:
-1. Ask which rail or feature to analyze
-2. Read `Knowledge/Reference/payments-domain.md` for rail mechanics and costs
+1. Ask which feature/product/tier to analyze and what specific pricing question to answer
+2. Read `Knowledge/Reference/domain-knowledge.md` (or equivalent) for cost structure and pricing mechanics
 3. Read `Knowledge/Research/competitors.md` for competitor pricing
-4. Read `GOALS.md` for strategic context (loss leader model)
+4. Read `GOALS.md` for strategic context (is this pricing optimizing for revenue, adoption, retention, or something else?)
 5. Draft using this template with real numbers where available, flagged estimates where not
 6. Run through `reviewers/finance.md` lens (unit economics) and `reviewers/commercial.md` lens (competitive position)
-7. [CFO] needs docs shared upfront — format for async review
+7. Format for async leadership review — no surprises in meetings

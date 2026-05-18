@@ -46,6 +46,6 @@ Process raw meeting notes (voice transcript, bullet points, or paste) into two o
    - If a go/no-go decision, pricing approval, scope change, or strategic direction shift was detected, prompt: "Want me to log this decision in [project]/decision-log.md?"
 
 8. **GOALS.md flag (prompt only — never auto-edit):**
-   - If a strategic shift is detected (e.g., PMF mandate change, priority reorder, new constraint from leadership), flag it:
+   - If a strategic shift is detected (e.g., priority reorder, new constraint from leadership, mandate change), flag it:
    - "This may affect GOALS.md — review and update if priorities shifted."
    - Never edit GOALS.md directly. The PM reviews and updates manually.

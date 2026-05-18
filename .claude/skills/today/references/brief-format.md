@@ -15,7 +15,7 @@ For each priority:
 Surface anything from Slack that needs the PM's attention today:
 - **Needs response:** Messages where the PM was asked a question, tagged, or a decision is waiting on them — show the person, channel, and what they need
 - **Decisions made without you:** Anything decided in channels/DMs that affects your product area — flag so the PM is aware
-- **Blockers raised:** If someone flagged a blocker in a banking channel, surface it with proposed action
+- **Blockers raised:** If someone flagged a blocker in a relevant channel, surface it with proposed action
 - **FYI:** Important context that doesn't need action but informs today's priorities
 
 Keep this section tight — 3-5 items max. If nothing notable, say "Slack quiet overnight."

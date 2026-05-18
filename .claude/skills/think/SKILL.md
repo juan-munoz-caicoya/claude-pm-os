@@ -12,12 +12,12 @@ Help me reason through a question or decision. No template, no formatted output 
 
 1. **Accept the topic:**
    - A question, decision, trade-off, or problem I'm wrestling with
-   - Can be specific ("Should we waive wire fees?") or open ("What's actually blocking PMF?")
+   - Can be specific ("Should we change pricing on feature X?") or open ("What's actually blocking adoption?")
 
 2. **Load relevant context:**
    - Read `GOALS.md` for current priorities and constraints
    - Read relevant `Projects/` folder if the topic maps to an initiative
-   - Read relevant `Knowledge/Reference/` files (payments-domain, banking-domain, product-thinking, etc.)
+   - Read relevant `Knowledge/Reference/` files (product-thinking, domain-knowledge, strategy-frameworks, etc.)
    - Read `Knowledge/Research/` if competitive context matters
    - Read `Knowledge/People/` files if the question involves stakeholder dynamics
    - Don't read everything — pick what's relevant to this specific question
@@ -25,9 +25,9 @@ Help me reason through a question or decision. No template, no formatted output 
 3. **Pick the right reviewer lenses:**
    - Don't always run all 4. Pick the ones that matter for this question:
      - `reviewers/engineering.md` — if buildability or technical feasibility is in play
-     - `reviewers/commercial.md` — if merchant adoption or sales pitch is in play
+     - `reviewers/commercial.md` — if customer adoption or sales pitch is in play
      - `reviewers/finance.md` — if unit economics or pricing is in play
-     - `reviewers/executive.md` — if strategic alignment or [CEO]'s priorities are in play
+     - `reviewers/executive.md` — if strategic alignment or leadership priorities are in play
    - Apply 1-3 lenses, not all 4 by default
 
 4. **Think through it:**

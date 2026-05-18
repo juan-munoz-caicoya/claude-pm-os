@@ -1,6 +1,6 @@
 ---
 name: pricing-analysis
-description: Pricing analysis covering rail costs, competitor benchmarks, and unit economics modeling. Use when user says "pricing analysis", "compare pricing", "unit economics", or "what should we charge".
+description: Pricing analysis covering cost structure, competitor benchmarks, and unit economics modeling. Use when user says "pricing analysis", "compare pricing", "unit economics", or "what should we charge".
 ---
 
 # /pricing-analysis — Pricing Analysis
@@ -10,22 +10,21 @@ Run a structured pricing analysis: gather costs, compare competitors, model scen
 
 ## Process
 
-1. **Ask:** Which rail or feature? What's the pricing question?
+1. **Ask:** Which feature/product/tier? What's the pricing question?
 
 2. **Gather domain context:**
-   - Read `Knowledge/Reference/payments-domain.md` for rail mechanics and costs
-   - Read `Knowledge/Reference/banking-domain.md` for BaaS model context
-   - Read `GOALS.md` for the loss leader strategy context
+   - Read `Knowledge/Reference/domain-knowledge.md` for cost mechanics and any partner/vendor economics
+   - Read `GOALS.md` for strategic context (is this optimizing for revenue, adoption, retention, or share?)
 
 3. **Pull competitor data:**
-   - Read `Knowledge/Research/competitors.md`
-   - Read `Knowledge/Research/wire-pricing-benchmark.md` or `Knowledge/Research/Cross_Border_Payment_Provider_Pricing_Benchmark_2025.md` as relevant
+   - Read `Knowledge/Research/competitors.md` for competitor pricing
+   - Read any pricing-specific research files in `Knowledge/Research/`
 
 4. **Model scenarios:**
-   - Read `Workflows/pricing-analysis/workflow-spec.md` for the full process
    - Build 2-3 scenarios with revenue/cost projections
-   - Model at current volume AND 10x scale
-   - Factor in loss leader equation
+   - Calculate unit economics per scenario
+   - Model at current volume AND at 10x scale
+   - If this is a strategic price point (loss leader, anchor, premium tier), show the funnel to the outcome you actually care about
 
 5. **Draft memo:**
    - Use `Templates/pricing-memo.md`
@@ -35,7 +34,15 @@ Run a structured pricing analysis: gather costs, compare competitors, model scen
 6. **Review:**
    - Apply `reviewers/finance.md` lens (unit economics)
    - Apply `reviewers/commercial.md` lens (competitive position)
-   - Format for [CFO] — async-ready
+   - Format for async leadership review
 
 7. **Output:**
    - Save to relevant `Projects/` folder or `_temp/`
+   - Flag any partner/vendor/regulator approvals required and timeline
+
+## Quality Checks
+- [ ] Recommendation is clear and specific (not "it depends")
+- [ ] All cost figures have sources or are flagged as estimates
+- [ ] Competitor comparison uses current data
+- [ ] Strategic-price-point logic shows the funnel to the outcome that justifies it
+- [ ] Partner/vendor/regulator approval requirements are flagged

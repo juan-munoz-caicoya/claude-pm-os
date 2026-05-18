@@ -16,8 +16,8 @@ Scan all sources from `Knowledge/Reference/slack-sources.md` for recent activity
 If the PM specifies a channel, person, topic, or time range, narrow the scan accordingly.
 
 Examples:
-- `/slack-scan international payments` → search all sources for "international payments"
-- `/slack-scan #banking-team` → read recent messages from that channel
+- `/slack-scan [topic]` → search all sources for that topic
+- `/slack-scan #[channel-name]` → read recent messages from that channel
 - `/slack-scan [person]` → read DMs + group chats with that person
 - `/slack-scan last 3 days` → scan all sources for the last 3 days
 
@@ -36,7 +36,7 @@ Examples:
    - `slack_read_user_profile` — get user details
 
 3. **Extract and organize:**
-   - **Decisions made** — anything decided that affects banking work
+   - **Decisions made** — anything decided that affects the PM's product area
    - **Action items for the PM** — things assigned, requested, or waiting on the PM
    - **Needs response** — unanswered questions or requests directed at the PM
    - **Blockers raised** — issues flagged by anyone on the team

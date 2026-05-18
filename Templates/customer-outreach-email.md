@@ -17,7 +17,7 @@ Hi [Name],
 [CTA — one clear next step. Link, reply, or calendar.]
 
 [Sign-off]
-Juan
+[Your name]
 
 ---
 
@@ -36,7 +36,7 @@ Hi [Name],
 [Low-friction CTA — reply to this email, 15-min call, or quick survey.]
 
 Thanks,
-Juan
+[Your name]
 
 ---
 
@@ -54,3 +54,4 @@ When running `/outreach-draft`:
    - **One CTA** — don't give 3 options, give 1 clear next step
    - **Short** — under 150 words per variant
 6. Tone: warm but direct. Not salesy, not corporate. Like a PM reaching out, not marketing.
+7. If the user has set a default name (in `GOALS.md` or memory), substitute it for `[Your name]` automatically.

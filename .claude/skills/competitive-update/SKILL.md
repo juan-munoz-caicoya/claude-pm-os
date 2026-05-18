@@ -6,11 +6,11 @@ description: Updates competitive intelligence when new information emerges about
 # /competitive-update — Competitive Intelligence Update
 
 ## What This Does
-Incrementally update competitive intelligence when new information emerges about Mercury, Brex, Relay, Ramp, or other competitors.
+Incrementally update competitive intelligence when new information emerges about a competitor.
 
 ## Process
 
-1. **Ask:** What competitor? What changed? (pricing, feature launch, positioning shift, funding round, etc.)
+1. **Ask:** What competitor? What changed? (pricing, feature launch, positioning shift, funding round, leadership change, etc.)
 
 2. **Read current intel:**
    - Read `Knowledge/Research/competitors.md` for existing competitive data
