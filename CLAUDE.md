@@ -13,7 +13,6 @@ PM Operating System for [COMPANY]. [One-line product description]. Current phase
 │   ├── Research/           # Competitors, pricing benchmarks, market research
 │   └── People/             # Stakeholder profiles (communication prefs, priorities)
 ├── Templates/              # PRD, biweekly update, pricing memo, pilot results, etc.
-├── Workflows/              # Step-by-step specs for recurring processes
 ├── Meetings/               # 1on1s/, standups/, biweekly/ (leadership updates)
 ├── Release Notes/          # Shipped feature documentation
 ├── reviewers/              # Sub-agent review lenses (engineering, commercial, finance, exec)
@@ -30,10 +29,12 @@ PM Operating System for [COMPANY]. [One-line product description]. Current phase
 | `Knowledge/Reference/company-context.md` | Work on strategy, positioning, or anything customer-facing |
 | `Knowledge/Reference/product-thinking.md` | Prioritize, evaluate trade-offs, or apply decision frameworks |
 | `Knowledge/Reference/domain-knowledge.md` | Do any pricing, domain-specific, or technical work |
-| `Knowledge/People/[person].md` | Draft a message, update, or ask to a named person |
-| `Knowledge/Research/[topic].md` | Do competitive positioning, segment targeting, or go-to-market planning |
 | `Knowledge/Reference/strategy-frameworks.md` | Evaluate strategic options using Rumelt's Kernel, DHM, or stress-testing techniques |
 | `Knowledge/Reference/slack-sources.md` | Scan Slack — lists all DMs, group chats, and channels to monitor |
+| `Knowledge/Research/competitors.md` | Do competitive positioning or assess a competitor move |
+| `Knowledge/Research/customer-evidence.md` | Reference customer pains, quotes, or adoption signals |
+| `Knowledge/People/[person].md` | Draft a message, update, or ask to a named person |
+| `Knowledge/Research/[topic].md` | Do segment targeting, deep competitive analysis, or go-to-market planning |
 
 ## Available Commands
 
@@ -55,6 +56,7 @@ PM Operating System for [COMPANY]. [One-line product description]. Current phase
 | `/slack-message` | Draft Slack message tailored to recipient |
 | `/slack-scan` | Scan Slack DMs, group chats, and channels for context, decisions, and action items. Supports topic/channel/person targeting. |
 | `/standup` | Quick daily standup: did/doing/blockers |
+| `/pilot-review` | Pilot checkpoint review (early or go/no-go) with quant + qual evidence |
 
 ## How to Work with Me
 

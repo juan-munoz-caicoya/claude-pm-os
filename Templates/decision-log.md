@@ -35,6 +35,6 @@ The following skills should prompt to log a new entry here when they detect a re
 
 - **`/meeting-notes`** — When a go/no-go decision, pricing approval, scope change, or strategic direction shift is detected in meeting notes
 - **`/prd-draft`** — When a PRD is finalized, log the key scope decisions (what's in v1, what's explicitly out)
-- **`/pilot-review`** — After any pilot review, log the recommendation (proceed / iterate / kill) and the outcome
+- **`/pilot-review`** — After any pilot checkpoint, log the recommendation (continue / adjust / pause, or proceed / iterate / kill) and the outcome
 
 **Prompt format:** "I noticed a [type] decision was made. Want me to log it in [project]/decision-log.md?"
