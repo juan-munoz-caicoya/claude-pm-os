@@ -36,9 +36,19 @@ Guide through problem definition using Socratic questioning, then draft a PRD it
    - Surface concerns from each perspective
 
 5. **Finalize:**
-   - Flag compliance dependencies
-   - Read `Workflows/prd-creation/workflow-spec.md` for quality checks
+   - Resolve open questions surfaced by reviewers
+   - Flag compliance / regulatory / privacy dependencies if relevant
+   - Add kill criteria: what would make us stop this initiative?
    - Prompt to log key scope decisions in the project's `decision-log.md`
 
 6. **Output:**
    - Save PRD to relevant `Projects/` folder
+   - Key decisions logged in project's `decision-log.md`
+
+## Quality Checks
+- [ ] Problem statement is specific, quantified, and evidence-backed
+- [ ] TL;DR sections can stand alone — a busy reader gets the picture
+- [ ] Scope is explicit: what's in v1, what's out, and why
+- [ ] Success metrics have both targets and kill thresholds (or signals if early-stage)
+- [ ] Compliance / regulatory dependencies called out (if applicable)
+- [ ] No vague language: "improve engagement" → specific metric with target

@@ -19,7 +19,6 @@ Draft a customer outreach email — either an Activation/Invite or a Feedback/Ch
    - Read `Knowledge/People/[recipient].md` if writing to a specific person
    - Read relevant `Projects/` folder for initiative context
    - Read `GOALS.md` for how this outreach connects to current goals
-   - Read `Workflows/customer-outreach/workflow-spec.md` for the full process
 
 3. **Draft the selected type with 2 tone variants using `Templates/customer-outreach-email.md`:**
    - **Tone A (Direct):** Concise, gets to the point fast, clear mechanics
@@ -33,4 +32,11 @@ Draft a customer outreach email — either an Activation/Invite or a Feedback/Ch
 
 5. **Output:**
    - 2 tone variants of the selected email type displayed inline
-   - Subject line options included
+   - Subject line options (short, specific — what they get, not what you want)
+
+## Quality Checks
+- [ ] Opens with their pain, not our product
+- [ ] Specific mechanics: what they get, how it works, what it costs
+- [ ] Single clear CTA
+- [ ] Under 150 words
+- [ ] No corporate jargon — reads like a person wrote it
