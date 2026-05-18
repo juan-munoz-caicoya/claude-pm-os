@@ -1,0 +1,22 @@
+# Daily / ephemeral output written by skills (today, eod, think, slack drafts, etc.)
+# Keep _temp/inbox.md and _temp/nudges.md tracked — they persist across days.
+_temp/today-*.md
+_temp/eod-*.md
+_temp/think-*.md
+_temp/slack-messages-*.md
+_temp/outreach-*.md
+_temp/draft-*.md
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Memory directory (created locally by Claude Code; not part of the template)
+memory/
+
+# Local-only Claude settings (per-user)
+.claude/settings.local.json
